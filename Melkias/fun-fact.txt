@@ -1,0 +1,1 @@
+I have  basically become a one-person full-stack, embedded systems, and OpenGL graphics department who somehow still finds time to ask for “fork vs clone” explanations like I didn’t just debug a MongoDB query. 
